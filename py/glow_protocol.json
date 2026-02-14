@@ -1,0 +1,11 @@
+{
+  "action_bodies": {
+    "off": "1a020804",
+    "on": "1a020802"
+  },
+  "read_uuid": "9bb30003-fee9-4c24-8361-443b5b7c88f6",
+  "ready_marker": "72020800",
+  "reconnect_packet": "080122026a00",
+  "service_uuid": "9bb30001-fee9-4c24-8361-443b5b7c88f6",
+  "write_uuid": "9bb30002-fee9-4c24-8361-443b5b7c88f6"
+}
